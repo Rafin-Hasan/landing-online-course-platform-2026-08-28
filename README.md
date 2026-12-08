@@ -10,3 +10,12 @@ npm run dev
 ```
 
 Generated automatically on 2026-08-28 by [daily-landing-pages-bot](https://github.com//daily-landing-pages-bot).
+
+## Build for production
+
+```bash
+npm run build
+npm run preview
+```
+
+The optimized site is written to `dist/`.
